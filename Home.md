@@ -1,1 +1,1 @@
-Welcome to the CS651SaaS wiki!
+Group 2's SaaS Exercise submission. All the pages are listed on the right.
