@@ -1,1 +1,1 @@
-[State whether app works or not, if it does not work, describe issues]
+The app works but in order to analyze another image, the page needs to be refreshed.
